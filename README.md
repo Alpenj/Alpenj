@@ -4,20 +4,20 @@
 
 ### About
 
-I earned a Master of Engineering (M.Eng.) in Advanced Device Technology and spent two years and four months researching optical-device packaging. I then planned web services for three years and nine months and led a full-stack web development team for one year and four months.
+I studied electronic engineering as an undergraduate and built and tested optical communications components in graduate school. After earning an M.Eng. in Advanced Device Technology, I spent two years and four months researching optical-device packaging. I then planned web services for three years and nine months and led a full-stack development team for one year and four months.
 
-We built SWEEPICK as a four-person team in Dongguk University’s DAPIER Physical AI program. I made the simulation training data, integrated the physical robot, and connected the mobile base and both arms through ROS 2. I developed and evaluated the ACT model with a teammate.
+I completed Dongguk University’s DAPIER Physical AI program, which ran from July to November 2026. Our four-person team built SWEEPICK, a low-cost mobile robot with two arms that picks up objects from the floor. I connected the mobile base and both arms through ROS 2 so the arms could pick up the object once the base stopped and signal when the base could move again. I also prepared simulation training data and developed and evaluated the ACT model with a teammate.
 
-We froze the epoch 30 model and ran it once per position in simulation. The robot completed **132/143** runs overall and **27/31** at Test positions held out from training. On November 1, 2026, the physical robot picked up an object, carried and placed it, and returned to its starting pose for the first time without human intervention.
+We froze the epoch 30 model and ran it once per position in simulation. The robot completed the task at 132 of 143 positions overall and at 27 of 31 Test positions held out from training. On November 1, 2026, the physical robot completed its first run without human intervention, picking up an object, carrying and placing it, and returning its arms to their starting pose.
 
 <details>
 <summary>국문 소개</summary>
 
-차세대소자공학 석사를 마치고 2년 4개월 동안 광소자 패키징을 연구했습니다. 이후 웹서비스를 3년 9개월 기획했고, 풀스택 웹 개발팀장으로 1년 4개월 일했습니다.
+대학에서 전자공학을 전공하고, 대학원에서는 광통신 부품을 개발하며 시제품을 제작하고 성능을 측정했습니다. 졸업 후에는 광소자 패키징을 2년 4개월 연구했습니다. 이후 3년 9개월 동안 웹서비스를 기획하고, 1년 4개월 동안 풀스택 개발팀을 이끌었습니다.
 
-동국대 DAPIER Physical AI 과정에서 4인 팀으로 SWEEPICK을 만들었습니다. 저는 시뮬레이션 학습 데이터를 만들고 실물 로봇을 통합했습니다. 이동 베이스와 양팔을 ROS 2로 연결했고, ACT 모델은 팀원 한 명과 함께 개발하고 평가했습니다.
+2026년 7월부터 11월까지 동국대학교의 Physical AI 교육 과정인 DAPIER를 수료했습니다. 4인 팀으로 바닥의 물체를 집어 옮기는 저비용 양팔 이동 로봇 SWEEPICK을 만들었습니다. 저는 이동 베이스와 양팔을 ROS 2로 연결해, 베이스가 멈추면 팔이 물체를 집고 팔 작업이 끝나면 베이스가 다시 출발하도록 구현했습니다. 시뮬레이션 학습 데이터를 만들고, ACT 모델은 팀원 한 명과 함께 개발하고 평가했습니다.
 
-epoch 30 모델을 고정해 시뮬레이션에서 위치마다 한 번씩 실행했습니다. 전체 **132/143곳**, 학습에 쓰지 않은 Test 위치 **27/31곳**에서 로봇이 작업을 마쳤습니다. 2026년 11월 1일에는 실물 로봇이 사람 개입 없이 물체를 집어 옮겨 놓고 시작 자세로 돌아오는 데 처음 성공했습니다.
+시뮬레이션에서 epoch 30 모델을 고정해 위치마다 한 번씩 시험했습니다. 전체 143곳 중 132곳에서, 학습에 쓰지 않은 Test 위치 31곳 중 27곳에서 작업을 완료했습니다. 2026년 11월 1일에는 실물 로봇이 사람 개입 없이 물체를 집어 옮겨 놓고 팔을 시작 자세로 되돌리는 데 처음 성공했습니다.
 
 [VERA](https://vera.builders/)는 회사에서 개발한 인테리어·건설 자재 관리 플랫폼입니다. 저는 AI 상담·자재·리스크 API를 만들고, AI가 응답하지 않을 때는 미리 정한 규칙으로 처리하도록 했습니다.
 
