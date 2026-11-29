@@ -4,24 +4,20 @@
 
 ### About
 
-I studied electronic engineering as an undergraduate and built and tested optical communications components in graduate school. After earning an M.Eng. in Advanced Device Technology, I spent two years and four months researching optical-device packaging. I then planned web services for three years and nine months and led a full-stack development team for one year and four months.
+On SWEEPICK, a four-person team project in Dongguk University's DAPIER program, I connected the physical robot's mobile base and two arms through ROS 2. I programmed the base to stop while the arms picked up an object from the floor and to move again when the arms finished. I built a FastAPI dashboard to send start and stop commands and check command responses and target and measured joint positions.
 
-I completed Dongguk University’s DAPIER Physical AI program, which ran from July to November 2026. Our four-person team built SWEEPICK, a low-cost mobile robot with two arms that picks objects up from the floor. I automated grasp demonstrations in RoboTwin and varied the color, background and lighting of 113 successful trajectories to create 565 views. On hardware, I automated grasp demonstrations, collected DAgger corrections and converted the recordings into ACT training data.
+I recorded grasp demonstrations on the physical robot and added 16 corrective demonstrations from failures to build the ACT training dataset. I designed, developed and evaluated the ACT model with a teammate. The physical robot completed its first unassisted run, from picking up the object through carrying and placing it and returning to its starting pose. In simulation, it completed the task at 27 of 31 positions held out from training.
 
-I linked the mobile base and both arms through ROS 2 and built a FastAPI dashboard to start and stop ACT and check command responses and target versus measured joint positions. I co-designed, developed and evaluated Custom ACT with one teammate.
-
-We froze the epoch 30 model and ran it once per position in simulation. The robot completed the task at 132 of 143 positions overall and at 27 of 31 Test positions held out from training. On November 1, 2026, the physical robot completed its first run without human intervention, picking up an object, carrying and placing it, and returning its arms to their starting pose.
+I studied electronic engineering and went on to build and test optical communications prototypes in graduate school. After graduating, I researched optical-device packaging, then worked in web service planning and full-stack development.
 
 <details>
 <summary>국문 소개</summary>
 
-대학에서 전자공학을 전공하고, 대학원에서는 광통신 부품을 개발하며 시제품을 제작하고 성능을 측정했습니다. 졸업 후에는 광소자 패키징을 2년 4개월 연구했습니다. 이후 3년 9개월 동안 웹서비스를 기획하고, 1년 4개월 동안 풀스택 개발팀을 이끌었습니다.
+동국대학교 DAPIER의 4인 팀 프로젝트 SWEEPICK에서 ROS 2로 실물 로봇의 이동 베이스와 양팔을 연결했습니다. 베이스가 멈추면 팔이 바닥의 물체를 집고, 팔 작업이 끝나면 베이스가 다시 출발하도록 구현했습니다. 직접 만든 FastAPI 대시보드에서 로봇에 시작·정지 명령을 보내고, 명령 응답과 관절의 목표값·실측값을 확인했습니다.
 
-2026년 7월부터 11월까지 동국대학교 Physical AI 교육 과정 DAPIER를 수료했습니다. 4인 팀으로 바닥의 물체를 집어 옮기는 저비용 양팔 이동 로봇 SWEEPICK을 만들었습니다. RoboTwin에서 집기 시연을 자동 생성하고 성공 궤적 113개의 색·배경·조명을 바꿔 565뷰를 만들었습니다. 실물에서는 집기 시연을 자동화하고 DAgger로 교정 시연을 수집해 녹화 기록을 ACT 학습용 데이터로 변환했습니다.
+실물 집기 시연을 기록하고, 실패 구간에서 동작을 교정한 시연 16개를 더해 ACT 학습용 데이터를 만들었습니다. ACT 모델은 팀원과 함께 설계하고 개발·평가했습니다. 실물 로봇은 사람 개입 없이 집기부터 운반·놓기와 복귀까지 처음 마쳤습니다. 시뮬레이션에서는 학습에 쓰지 않은 위치 31곳 중 27곳에서 작업을 완료했습니다.
 
-이동 베이스와 양팔을 ROS 2로 연결하고, 직접 만든 FastAPI 대시보드에서 ACT를 시작·정지하며 명령 응답과 관절 목표값·실측값을 확인했습니다. 팀원 한 명과 Custom ACT를 공동 설계·개발하고 평가했습니다.
-
-시뮬레이션에서 epoch 30 모델을 고정해 위치마다 한 번씩 시험했습니다. 전체 143곳 중 132곳에서, 학습에 쓰지 않은 Test 위치 31곳 중 27곳에서 작업을 완료했습니다. 2026년 11월 1일에는 실물 로봇이 사람 개입 없이 물체를 집어 옮겨 놓고 팔을 시작 자세로 되돌리는 데 처음 성공했습니다.
+대학에서 전자공학을 전공하고, 대학원에서는 광통신 부품의 시제품을 제작하고 성능을 측정했습니다. 졸업 후에는 광소자 패키징을 연구했고, 이후 웹서비스 기획과 풀스택 개발을 했습니다.
 
 [VERA](https://vera.builders/)는 회사에서 개발한 인테리어·건설 자재 관리 플랫폼입니다. 저는 AI 상담·자재·리스크 API를 만들고, AI가 응답하지 않을 때는 미리 정한 규칙으로 처리하도록 했습니다.
 
