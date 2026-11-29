@@ -106,6 +106,7 @@ I fix Python projects that run into encoding and file-handling bugs on Windows. 
 | [CustomTkinter](https://github.com/TomSchimansky/CustomTkinter/pull/2894) | Read theme JSON files as UTF-8 | [![PR 2894 status](https://img.shields.io/github/pulls/detail/state/TomSchimansky/CustomTkinter/2894?style=flat&label=)](https://github.com/TomSchimansky/CustomTkinter/pull/2894) |
 | [ComicTagger](https://github.com/comictagger/comictagger/pull/860) | Read the `--metadata @file` YAML as UTF-8 | [![PR 860 status](https://img.shields.io/github/pulls/detail/state/comictagger/comictagger/860?style=flat&label=)](https://github.com/comictagger/comictagger/pull/860) |
 | [OnionShare](https://github.com/onionshare/onionshare/pull/2184) | Save received text messages as UTF-8 | [![PR 2184 status](https://img.shields.io/github/pulls/detail/state/onionshare/onionshare/2184?style=flat&label=)](https://github.com/onionshare/onionshare/pull/2184) |
+| [PySceneDetect](https://github.com/Breakthrough/PySceneDetect/pull/633) | Read config files as UTF-8 | [![PR 633 status](https://img.shields.io/github/pulls/detail/state/Breakthrough/PySceneDetect/633?style=flat&label=)](https://github.com/Breakthrough/PySceneDetect/pull/633) |
 
 ---
 
