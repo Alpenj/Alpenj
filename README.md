@@ -6,7 +6,7 @@
 
 On SWEEPICK, a four-person team project in Dongguk University's DAPIER program, I connected the physical robot's mobile base and two arms through ROS 2. I programmed the base to stop while the arms picked up an object from the floor and to move again when the arms finished. I built a FastAPI dashboard to send start and stop commands and check command responses and target and measured joint positions.
 
-I recorded grasp demonstrations on the physical robot and added 16 corrective demonstrations from failures to build the ACT training dataset. I designed, developed and evaluated the ACT model with a teammate. The physical robot completed its first unassisted run, from picking up the object through carrying and placing it and returning to its starting pose. In simulation, it completed the task at 27 of 31 positions held out from training.
+I recorded grasp demonstrations on the physical robot and added 16 corrective demonstrations from failures to build the ACT training dataset. I designed, developed and evaluated the ACT model with a teammate. The physical robot completed its first unassisted run, from picking up the object through carrying and placing it and returning its arms to their starting pose. In simulation, it completed the task at 27 of 31 positions held out from training.
 
 I studied electronic engineering and went on to build and test optical communications prototypes in graduate school. After graduating, I researched optical-device packaging, then worked in web service planning and full-stack development.
 
