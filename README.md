@@ -108,6 +108,7 @@ I fix Python projects that run into encoding and file-handling bugs on Windows. 
 | [OnionShare](https://github.com/onionshare/onionshare/pull/2184) | Save received text messages as UTF-8 | [![PR 2184 status](https://img.shields.io/github/pulls/detail/state/onionshare/onionshare/2184?style=flat&label=)](https://github.com/onionshare/onionshare/pull/2184) |
 | [PySceneDetect](https://github.com/Breakthrough/PySceneDetect/pull/633) | Read config files as UTF-8 | [![PR 633 status](https://img.shields.io/github/pulls/detail/state/Breakthrough/PySceneDetect/633?style=flat&label=)](https://github.com/Breakthrough/PySceneDetect/pull/633) |
 | [rope](https://github.com/python-rope/rope/pull/995) | Read `config.py` and run modules with Python's source encoding detection | [![PR 995 status](https://img.shields.io/github/pulls/detail/state/python-rope/rope/995?style=flat&label=)](https://github.com/python-rope/rope/pull/995) |
+| [Radicale](https://github.com/Kozea/Radicale/pull/2432) | Read configuration and rights files as UTF-8 | [![PR 2432 status](https://img.shields.io/github/pulls/detail/state/Kozea/Radicale/2432?style=flat&label=)](https://github.com/Kozea/Radicale/pull/2432) |
 
 ---
 
