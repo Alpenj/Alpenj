@@ -6,7 +6,7 @@
 
 On SWEEPICK, a four-person team project in Dongguk University's DAPIER program, I connected the physical robot's mobile base and two arms through ROS 2. I programmed the base to stop while the arms picked up an object from the floor and to move again when the arms finished. I built a FastAPI dashboard to send start and stop commands and check command responses and target and measured joint positions.
 
-I recorded grasp demonstrations on the physical robot and added 16 corrective demonstrations from failures to build the ACT training dataset. I designed, developed and evaluated the ACT model with a teammate. The physical robot completed its first unassisted run, from picking up the object through carrying and placing it and returning its arms to their starting pose. In simulation, the robot completed the pick-and-stow task at 27 of 31 held-out test positions (87.1%) and at 132 of 143 positions overall (92.3%, including training positions), with one run per position.
+I recorded grasp demonstrations on the physical robot and added corrective demonstrations from failures to build the ACT training dataset. I designed, developed and evaluated the ACT model with a teammate. The physical robot completed its first unassisted run, from picking up the object through carrying and placing it and returning its arms to their starting pose. In simulation, the robot completed the pick-and-stow task at 27 of 31 held-out test positions (87.1%) and at 132 of 143 positions overall (92.3%, including training positions), with one run per position.
 
 I studied electronic engineering and went on to build and test optical communications prototypes in graduate school. After graduating, I researched optical-device packaging, then worked in web service planning and full-stack development.
 
@@ -15,7 +15,7 @@ I studied electronic engineering and went on to build and test optical communica
 
 동국대학교 DAPIER의 4인 팀 프로젝트 SWEEPICK에서 ROS 2로 실물 로봇의 이동 베이스와 양팔을 연결했습니다. 베이스가 멈추면 팔이 바닥의 물체를 집고, 팔 작업이 끝나면 베이스가 다시 출발하도록 구현했습니다. 직접 만든 FastAPI 대시보드에서 로봇에 시작·정지 명령을 보내고, 명령 응답과 관절의 목표값·실측값을 확인했습니다.
 
-실물 집기 시연을 기록하고, 실패 구간에서 동작을 교정한 시연 16개를 더해 ACT 학습용 데이터를 만들었습니다. ACT 모델은 팀원과 함께 설계하고 개발·평가했습니다. 실물 로봇은 사람 개입 없이 집기부터 운반·놓기와 복귀까지 처음 마쳤습니다. 시뮬레이션에서는 학습에 쓰지 않은 별도 테스트 31곳 중 27곳(87.1%), 전체 143곳 중 132곳(92.3%, 학습 위치 포함)에서 집기·정리를 완료했습니다. 위치마다 한 번씩 실행했습니다.
+실물 집기 시연을 기록하고, 실패 구간에서 동작을 교정한 시연을 더해 ACT 학습용 데이터를 만들었습니다. ACT 모델은 팀원과 함께 설계하고 개발·평가했습니다. 실물 로봇은 사람 개입 없이 집기부터 운반·놓기와 복귀까지 처음 마쳤습니다. 시뮬레이션에서는 학습에 쓰지 않은 별도 테스트 31곳 중 27곳(87.1%), 전체 143곳 중 132곳(92.3%, 학습 위치 포함)에서 집기·정리를 완료했습니다. 위치마다 한 번씩 실행했습니다.
 
 대학에서 전자공학을 전공하고, 대학원에서는 광통신 부품의 시제품을 제작하고 성능을 측정했습니다. 졸업 후에는 광소자 패키징을 연구했고, 이후 웹서비스 기획과 풀스택 개발을 했습니다.
 
