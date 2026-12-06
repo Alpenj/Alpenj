@@ -109,6 +109,8 @@ I fix Python projects that run into encoding and file-handling bugs on Windows. 
 | [PySceneDetect](https://github.com/Breakthrough/PySceneDetect/pull/633) | Read config files as UTF-8 | [![PR 633 status](https://img.shields.io/github/pulls/detail/state/Breakthrough/PySceneDetect/633?style=flat&label=)](https://github.com/Breakthrough/PySceneDetect/pull/633) |
 | [rope](https://github.com/python-rope/rope/pull/995) | Read `config.py` and run modules with Python's source encoding detection | [![PR 995 status](https://img.shields.io/github/pulls/detail/state/python-rope/rope/995?style=flat&label=)](https://github.com/python-rope/rope/pull/995) |
 | [Radicale](https://github.com/Kozea/Radicale/pull/2432) | Read configuration and rights files as UTF-8 | [![PR 2432 status](https://img.shields.io/github/pulls/detail/state/Kozea/Radicale/2432?style=flat&label=)](https://github.com/Kozea/Radicale/pull/2432) |
+| [Leo](https://github.com/leo-editor/leo-editor/pull/5110) | Write exported outlines in the outline's encoding | [![PR 5110 status](https://img.shields.io/github/pulls/detail/state/leo-editor/leo-editor/5110?style=flat&label=)](https://github.com/leo-editor/leo-editor/pull/5110) |
+| [esptool](https://github.com/espressif/esptool/pull/1206) | Read `@file` arguments as UTF-8 | [![PR 1206 status](https://img.shields.io/github/pulls/detail/state/espressif/esptool/1206?style=flat&label=)](https://github.com/espressif/esptool/pull/1206) |
 
 ---
 
