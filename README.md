@@ -111,6 +111,7 @@ I fix Python projects that run into encoding and file-handling bugs on Windows. 
 | [Radicale](https://github.com/Kozea/Radicale/pull/2432) | Read configuration and rights files as UTF-8 | [![PR 2432 status](https://img.shields.io/github/pulls/detail/state/Kozea/Radicale/2432?style=flat&label=)](https://github.com/Kozea/Radicale/pull/2432) |
 | [Leo](https://github.com/leo-editor/leo-editor/pull/5110) | Write exported outlines in the outline's encoding | [![PR 5110 status](https://img.shields.io/github/pulls/detail/state/leo-editor/leo-editor/5110?style=flat&label=)](https://github.com/leo-editor/leo-editor/pull/5110) |
 | [esptool](https://github.com/espressif/esptool/pull/1206) | Read `@file` arguments as UTF-8 | [![PR 1206 status](https://img.shields.io/github/pulls/detail/state/espressif/esptool/1206?style=flat&label=)](https://github.com/espressif/esptool/pull/1206) |
+| [ffmpeg-normalize](https://github.com/slhck/ffmpeg-normalize/pull/330) | Read `--input-list` files written as UTF-8 or UTF-16 | [![PR 330 status](https://img.shields.io/github/pulls/detail/state/slhck/ffmpeg-normalize/330?style=flat&label=)](https://github.com/slhck/ffmpeg-normalize/pull/330) |
 
 ---
 
