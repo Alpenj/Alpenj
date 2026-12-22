@@ -114,6 +114,10 @@ I fix Python projects that run into encoding and file-handling bugs on Windows. 
 | [ffmpeg-normalize](https://github.com/slhck/ffmpeg-normalize/pull/330) | Read `--input-list` files written as UTF-8 or UTF-16 | [![PR 330 status](https://img.shields.io/github/pulls/detail/state/slhck/ffmpeg-normalize/330?style=flat&label=)](https://github.com/slhck/ffmpeg-normalize/pull/330) |
 | [Tartube](https://github.com/axcore/tartube/pull/810) | Write FFmpeg concat lists as UTF-8 | [![PR 810 status](https://img.shields.io/github/pulls/detail/state/axcore/tartube/810?style=flat&label=)](https://github.com/axcore/tartube/pull/810) |
 | [Leo](https://github.com/leo-editor/leo-editor/pull/5123) | Write files from nodes as UTF-8 | [![PR 5123 status](https://img.shields.io/github/pulls/detail/state/leo-editor/leo-editor/5123?style=flat&label=)](https://github.com/leo-editor/leo-editor/pull/5123) |
+| [ffmpeg-normalize](https://github.com/slhck/ffmpeg-normalize/pull/338) | Read preset files as UTF-8 or UTF-16 | [![PR 338 status](https://img.shields.io/github/pulls/detail/state/slhck/ffmpeg-normalize/338?style=flat&label=)](https://github.com/slhck/ffmpeg-normalize/pull/338) |
+| [Locust](https://github.com/locustio/locust/pull/3693) | Read the `--config-users` JSON file as UTF-8 | [![PR 3693 status](https://img.shields.io/github/pulls/detail/state/locustio/locust/3693?style=flat&label=)](https://github.com/locustio/locust/pull/3693) |
+| [pipenv](https://github.com/pypa/pipenv/pull/6953) | Replace an old `Pipfile.lock.bak` when backing up a corrupt lockfile | [![PR 6953 status](https://img.shields.io/github/pulls/detail/state/pypa/pipenv/6953?style=flat&label=)](https://github.com/pypa/pipenv/pull/6953) |
+| [trimesh](https://github.com/mikedh/trimesh/pull/2783) | Fix the `graph_to_svg` temporary file on Windows | [![PR 2783 status](https://img.shields.io/github/pulls/detail/state/mikedh/trimesh/2783?style=flat&label=)](https://github.com/mikedh/trimesh/pull/2783) |
 
 ---
 
